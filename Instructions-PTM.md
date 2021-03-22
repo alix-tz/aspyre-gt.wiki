@@ -23,7 +23,7 @@ dossier principal/
 
 Bien que les fichiers transmis soient des `tar.gz`, je n'ai pas développé de fonction exprès donc il faut les changer en `.zip`.
 
-### Image à charger dans eScriptorium
+### Noms des images à charger dans eScriptorium (après application d'Aspyre)
 
 Lors de la transformation, Aspyre modifie automatiquement le nom de l'image source (`//sourceImageInformation/fileName`) de la manière suivante : même si l'image dans le dossier s'appelle "image-1", on suppose que toutes les images ont été renommées d'après le nom du dossier qui la contient. Donc, au lieu de `1923_pg0001.xml_data/image-1.png`, la valeur inscrite dans le noeud **fileName** est `1923_pg0001.png`. 
 
