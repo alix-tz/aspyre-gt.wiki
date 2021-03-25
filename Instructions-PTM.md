@@ -1,4 +1,4 @@
-![Dernière MàJ](https://img.shields.io/static/v1?style=plastic&label=Dernière%20MàJ&message=22/03/2021&color=orange)
+![Dernière MàJ](https://img.shields.io/static/v1?style=plastic&label=Dernière%20MàJ&message=25/03/2021&color=orange)
 
 # Préparation des données
 
@@ -34,6 +34,8 @@ Vous avez deux options si ce n'est pas comment ça que vos images sont nommées 
 - soit vous modifiez le noms de vos images de manière à correspondre à la valeur inscrite dans le script
 
 # Installation
+
+(Aspyre 0.3.2 minimum !)
 
 ```
 $ git clone https://github.com/alix-tz/aspyre-gt.git
