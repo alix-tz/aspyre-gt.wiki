@@ -29,7 +29,7 @@ Bien que les fichiers transmis soient des `tar.gz`, je n'ai pas développé de f
 
 Lors de la transformation, Aspyre modifie automatiquement le nom de l'image source (`//sourceImageInformation/fileName`) de la manière suivante : même si l'image dans le dossier s'appelle "image-1", on suppose que toutes les images ont été renommées d'après le nom du dossier qui la contient. Donc, au lieu de `1923_pg0001.xml_data/image-1.png`, la valeur inscrite dans le noeud **fileName** est `1923_pg0001.png`. 
 
-Vous avez deux options si ce n'est pas comment ça que vos images sont nommées (et prévenez-moi):
+Vous avez deux options si ce n'est pas comme ça que vos images sont nommées (et prévenez-moi):
 - soit vous avez un autre système de nommage des images avant import et il faut le reporter (de manière assez simple) dans [`get_image_filename()`](https://github.com/alix-tz/aspyre-gt/blob/cb032bc9d65a902973f3c555d1110da2b208ed07/aspyre/aspyrelib/manage/manage_pdfaltotoes.py#L118)
 - soit vous modifiez le noms de vos images de manière à correspondre à la valeur inscrite dans le script
 
